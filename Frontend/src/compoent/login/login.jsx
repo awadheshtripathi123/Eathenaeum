@@ -35,8 +35,7 @@ const Login = ({ setLoginShow, curState, setCurState }) => {
         if (!(name === 'termCondition'))
             setData(data => ({ ...data, [name]: value }));
         if (name === 'termCondition')
-            setData(data => ({ ...data, [name]: document.getElementById('signupcheckbox').checked }));
-        console.log(data)
+            setData(data => ({ ...data, [name]: document.getElementById('signupcheckbox').checked })); 
     }
 
     const onLogin = async (event) => {

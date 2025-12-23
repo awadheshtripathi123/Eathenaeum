@@ -32,10 +32,7 @@ const Navbar = ({ setLoginShow, setCurState }) => {
         }
         document.getElementById("navbar-closed-Id").classList.toggle("disable")
     }
-
-
-
-
+ 
     const searchResult = (e) => {
         const inputValue = e.target.value;
         setInput(inputValue);

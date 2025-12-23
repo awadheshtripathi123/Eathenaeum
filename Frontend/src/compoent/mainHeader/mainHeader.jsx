@@ -6,9 +6,9 @@ const MainHeader = () => {
         <div className='header'>
             <div className="header-container">
                 <div className="header-content">
-                    <h1>Letest <br /> Streamlined <br /> For All</h1>
+                    <h1>Latest <br /> Streamlined <br /> For All</h1>
                     <p>A unified learning space without boundaries-where knowledge transcends language, academia and industry unite to shape the future.</p>
-                    <a href="#" className="button">e-learning platform</a>
+                    <a href="#" className="button">E-learning platform</a>
                 </div>
                 <div className="header-image-container">
                     <img src={assets.header_image} alt="" />
